@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🍬 Misti Bhanga 🍬</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1 class="title">🍬 মিষ্টি ভাঙা 🍬</h1>
+
+  <div class="stats">
+    <div>স্কোর: <span id="score">0</span></div>
+    <div>সময়: <span id="timer">60</span> সেকেন্ড</div>
+  </div>
+
+  <div id="gameBoard" class="game-board"></div>
+
+  <div id="gameOver" class="game-over hidden">
+    <h2>⏰ সময় শেষ!</h2>
+    <p>আপনার স্কোর: <span id="finalScore"></span></p>
+    <button onclick="restartGame()">পুনরায় শুরু করুন</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
